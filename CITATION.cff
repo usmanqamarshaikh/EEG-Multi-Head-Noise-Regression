@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the associated paper."
+title: "Multi-head noise regression for single-channel EEG"
+type: software
+license: MIT
+repository-code: "https://github.com/<your-org>/<your-repo>"
+authors:
+  - family-names: "Shaikh"
+    given-names: "Usman"
+  - family-names: "Kalra"
+    given-names: "Anubha"
+  - family-names: "Lowe"
+    given-names: "Andrew"
+preferred-citation:
+  type: article
+  title: "Multi-head noise regression for single-channel EEG: estimating ocular and muscle contamination to guide artifact removal"
+  authors:
+    - family-names: "Shaikh"
+      given-names: "Usman"
+    - family-names: "Kalra"
+      given-names: "Anubha"
+    - family-names: "Lowe"
+      given-names: "Andrew"
+  year: 2026
+  journal: "<Journal name>"
+  doi: "<DOI>"
